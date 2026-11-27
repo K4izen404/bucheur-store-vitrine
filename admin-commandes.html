@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vitrine de présentation du site e-commerce Bûcheur Études & Business — iPhone au Sénégal.">
+  <title>Espace Admin · Bûcheur Études &amp; Business</title>
+  <link rel="icon" href="assets/uploads/logo.jpg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/vitrine.css">
+  <link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body>
+  <div class="demo-bar">Vitrine de démonstration — design et parcours réels, achats simulés · <a href="https://github.com/K4izen404/bucheur-store" target="_blank" rel="noopener">Voir le projet complet</a></div>
+<header>
+  <nav class="navbar">
+    <a href="index.html" class="brand">
+      <img src="assets/uploads/logo.jpg" alt="Bûcheur Études & Business">
+      <span>BÛCHEUR <em>ÉTUDES &amp; BUSINESS</em></span>
+    </a>
+    <button class="menu-toggle" aria-label="Menu">☰</button>
+    <div class="nav-links">
+      <a href="index.html">Accueil</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="https://wa.me/221777572776?text=Bonjour%20B%C3%BBcheur%20%C3%89tudes%20%26%20Business%2C%20j%27ai%20une%20question" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="compte.html">Connexion</a>
+    </div>
+    <a href="panier.html" class="cart-btn">🛒 <span>Panier</span><span class="cart-badge">0</span></a>
+  </nav>
+</header>
+  <main>
+    <div class="toasts" id="toast-container" aria-live="polite"></div>
+    <div class="admin-layout">
+  <aside class="sidebar">
+    <div class="brand"><img src="assets/uploads/logo.jpg" alt=""><span>BÛCHEUR<em>ÉTUDES &amp; BUSINESS</em></span></div>
+    <a href="admin.html">📊 Tableau de bord</a>
+    <a href="admin-produits.html">📦 Produits</a>
+    <a href="admin-commandes.html" class="active">🧾 Commandes</a>
+    <a href="#" data-demo-action="Gestion des utilisateurs — écran non inclus dans la vitrine.">👥 Utilisateurs</a>
+    <a href="#" data-demo-action="Réglages — écran non inclus dans la vitrine.">⚙️ Réglages</a>
+    <div class="spacer"></div>
+    <a href="index.html">🌐 Voir le site</a>
+    <a href="#" data-demo-action="Déconnexion simulée.">🚪 Déconnexion</a>
+  </aside>
+  <div class="main">
+  <div class="page-title">🧾 Commandes</div>
+  <div class="demo-note reveal">👀 Liste de commandes fictive pour la démonstration.</div>
+  <form class="filters demo-form">
+    <select><option>Statut commande : tous</option><option>En cours de préparation</option><option>Expédiée</option><option>Livrée</option></select>
+    <select><option>Paiement : tous</option><option>Payé</option><option>En attente</option></select>
+  </form>
+  <div class="panel">
+    <table>
+      <tr><th>#</th><th>Client</th><th>Téléphone</th><th>Adresse</th><th>Total</th><th>Paiement</th><th>Statut paiement</th><th>Statut</th><th>Modifier</th><th>Date</th></tr>
+      <tr>
+      <td><b>#1042</b></td>
+      <td>Amina Diallo</td>
+      <td>77 123 45 67<br><a href="https://wa.me/221771234567" target="_blank" rel="noopener" style="font-size:11.5px;">💬 WhatsApp</a></td>
+      <td style="color:var(--gray); font-size:12.5px;">Rufisque</td>
+      <td style="color:var(--gold); font-weight:700;">675 000 F</td>
+      <td>🌊 Wave</td>
+      <td><span class="badge-pill badge-pending">En attente</span></td>
+      <td><span class="badge-pill badge-order">En cours de préparation</span></td>
+      <td><select style="min-width:150px;" data-demo-action="Changement de statut simulé."><option>En cours de préparation</option><option>Livrée</option><option>Expédiée</option></select></td>
+      <td style="color:var(--gray); font-size:12.5px;">2026-11-24 14:32</td>
+    </tr><tr>
+      <td><b>#1041</b></td>
+      <td>Moussa Fall</td>
+      <td>76 456 78 90<br><a href="https://wa.me/221771234567" target="_blank" rel="noopener" style="font-size:11.5px;">💬 WhatsApp</a></td>
+      <td style="color:var(--gray); font-size:12.5px;">Nord-Foire</td>
+      <td style="color:var(--gold); font-weight:700;">585 000 F</td>
+      <td>🌊 Wave</td>
+      <td><span class="badge-pill badge-paid">Payé</span></td>
+      <td><span class="badge-pill badge-order">Expédiée</span></td>
+      <td><select style="min-width:150px;" data-demo-action="Changement de statut simulé."><option>Expédiée</option><option>Livrée</option><option>Expédiée</option></select></td>
+      <td style="color:var(--gray); font-size:12.5px;">2026-11-23 10:05</td>
+    </tr><tr>
+      <td><b>#1040</b></td>
+      <td>Fatou Ndiaye</td>
+      <td>78 112 23 34<br><a href="https://wa.me/221771234567" target="_blank" rel="noopener" style="font-size:11.5px;">💬 WhatsApp</a></td>
+      <td style="color:var(--gray); font-size:12.5px;">Dakar</td>
+      <td style="color:var(--gold); font-weight:700;">450 000 F</td>
+      <td>🌊 Wave</td>
+      <td><span class="badge-pill badge-paid">Payé</span></td>
+      <td><span class="badge-pill badge-order">Livrée</span></td>
+      <td><select style="min-width:150px;" data-demo-action="Changement de statut simulé."><option>Livrée</option><option>Livrée</option><option>Expédiée</option></select></td>
+      <td style="color:var(--gray); font-size:12.5px;">2026-11-22 16:48</td>
+    </tr><tr>
+      <td><b>#1039</b></td>
+      <td>Ibrahima Sy</td>
+      <td>77 901 12 13<br><a href="https://wa.me/221771234567" target="_blank" rel="noopener" style="font-size:11.5px;">💬 WhatsApp</a></td>
+      <td style="color:var(--gray); font-size:12.5px;">Pikine</td>
+      <td style="color:var(--gold); font-weight:700;">380 000 F</td>
+      <td>💵 Livraison</td>
+      <td><span class="badge-pill badge-paid">Payé</span></td>
+      <td><span class="badge-pill badge-order">Livrée</span></td>
+      <td><select style="min-width:150px;" data-demo-action="Changement de statut simulé."><option>Livrée</option><option>Livrée</option><option>Expédiée</option></select></td>
+      <td style="color:var(--gray); font-size:12.5px;">2026-11-20 08:12</td>
+    </tr>
+    </table>
+  </div>
+</div>
+  </main>
+  <footer>
+  <div class="footer-grid">
+    <div>
+      <h4>Bûcheur Études & Business</h4>
+      <p>Votre boutique en ligne de confiance pour les iPhones. Produits authentiques, prix justes et livraison rapide partout au Sénégal.</p>
+    </div>
+    <div>
+      <h4>Liens rapides</h4>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="panier.html">Panier</a>
+      <a href="compte.html">Mon compte</a>
+      <a href="admin.html">Aperçu admin</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>Paiement : Wave · Orange Money · À la livraison</p>
+      <p style="margin-top:8px;">📞 <a href="https://wa.me/221777572776" target="_blank" rel="noopener">+221 77 757 27 76</a></p>
+      <p>📍 Rufisque & Nord-Foire</p>
+      <p>🇸🇳 Sénégal</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Bûcheur Études & Business — Tous droits réservés · Vitrine statique</div>
+</footer>
+<a href="https://wa.me/221777572776?text=Bonjour%20B%C3%BBcheur%20%C3%89tudes%20%26%20Business%2C%20je%20souhaite%20des%20informations" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Discuter sur WhatsApp">💬</a>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/demo.js"></script>
+</body>
+</html>

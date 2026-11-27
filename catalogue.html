@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vitrine de présentation du site e-commerce Bûcheur Études & Business — iPhone au Sénégal.">
+  <title>Catalogue · Bûcheur Études &amp; Business</title>
+  <link rel="icon" href="assets/uploads/logo.jpg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/vitrine.css">
+</head>
+<body>
+  <div class="demo-bar">Vitrine de démonstration — design et parcours réels, achats simulés · <a href="https://github.com/K4izen404/bucheur-store" target="_blank" rel="noopener">Voir le projet complet</a></div>
+<header>
+  <nav class="navbar">
+    <a href="index.html" class="brand">
+      <img src="assets/uploads/logo.jpg" alt="Bûcheur Études & Business">
+      <span>BÛCHEUR <em>ÉTUDES &amp; BUSINESS</em></span>
+    </a>
+    <button class="menu-toggle" aria-label="Menu">☰</button>
+    <div class="nav-links">
+      <a href="index.html">Accueil</a>
+      <a href="catalogue.html" class="active">Catalogue</a>
+      <a href="https://wa.me/221777572776?text=Bonjour%20B%C3%BBcheur%20%C3%89tudes%20%26%20Business%2C%20j%27ai%20une%20question" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="compte.html">Connexion</a>
+    </div>
+    <a href="panier.html" class="cart-btn">🛒 <span>Panier</span><span class="cart-badge">0</span></a>
+  </nav>
+</header>
+  <main>
+    <div class="toasts" id="toast-container" aria-live="polite"></div>
+    
+<section class="section">
+  <div class="section-head reveal">
+    <div><h2>Catalogue</h2><div class="sub" data-result-count>6 iPhone(s) disponible(s)</div></div>
+    <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+      <input type="text" data-search placeholder="🔍 Rechercher un iPhone…" style="background:var(--dark-3); border:1px solid rgba(255,255,255,0.1); color:var(--white); padding:10px 14px; border-radius:10px; min-width:220px;">
+      <select data-sort style="background:var(--dark-3); border:1px solid rgba(255,255,255,0.1); color:var(--white); padding:10px 14px; border-radius:10px;">
+        <option value="recent">Plus récents</option>
+        <option value="price_asc">Prix croissant</option>
+        <option value="price_desc">Prix décroissant</option>
+        <option value="name">Nom A-Z</option>
+      </select>
+    </div>
+  </div>
+  <div class="demo-note reveal">👀 Les filtres et le tri fonctionnent côté navigateur, comme sur le vrai catalogue.</div>
+  <button type="button" class="filter-toggle btn btn-outline btn-sm" style="display:none;">⚙️ Filtres</button>
+  <div class="split" style="grid-template-columns: 220px 1fr;">
+    <aside class="panel reveal d1 filter-aside" style="padding:20px;">
+      <h3 style="font-size:14px; margin-bottom:14px;">Filtres</h3>
+      <div class="field"><label>Modèle</label><select data-filter="model"><option value="">Tous</option><option value="iPhone 12">iPhone 12</option><option value="iPhone 13">iPhone 13</option><option value="iPhone 14">iPhone 14</option><option value="iPhone 15">iPhone 15</option></select></div>
+      <div class="field"><label>Couleur</label><select data-filter="color"><option value="">Toutes</option><option value="Bleu Pacifique">Bleu Pacifique</option><option value="Bleu Titane">Bleu Titane</option><option value="Minuit">Minuit</option><option value="Rouge (PRODUCT)">Rouge (PRODUCT)</option><option value="Titanium Naturel">Titanium Naturel</option><option value="Vert">Vert</option></select></div>
+      <div class="field"><label>Stockage</label><select data-filter="storage"><option value="">Tous</option><option value="128 Go">128 Go</option><option value="256 Go">256 Go</option><option value="64 Go">64 Go</option></select></div>
+      <div class="field"><label>État</label><select data-filter="condition"><option value="">Tous</option><option value="Neuf">Neuf</option><option value="Reconditionné A">Reconditionné A</option><option value="Reconditionné A+">Reconditionné A+</option></select></div>
+      <button type="button" data-reset-filters class="btn btn-outline btn-sm btn-block">✕ Effacer les filtres</button>
+    </aside>
+    <div>
+      <div class="grid" id="catalog-grid" data-grid style="grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));"><a href="produit-1.html" class="card reveal" style="display:block;"
+   data-model="iPhone 15" data-color="Titanium Naturel" data-storage="256 Go" data-condition="Neuf" data-price="675000" data-name="iPhone 15 Pro Max 256 Go">
+  <div class="card-img">
+    <span class="badge-sale">-10%</span>
+    <img src="assets/uploads/dd4dcbff_iphone15promax_titanium..jpg" alt="iPhone 15 Pro Max 256 Go" loading="lazy">
+    <span class="badge-stock">En stock</span>
+  </div>
+  <div class="card-body">
+    <div class="model">iPhone 15</div>
+    <h3>iPhone 15 Pro Max 256 Go</h3>
+    <div class="specs">256 Go · Titanium Naturel · Neuf</div>
+    <div class="card-price"><span class="now">675 000 F</span><span class="old">750 000 F</span></div>
+  </div>
+</a><a href="produit-2.html" class="card reveal" style="display:block;"
+   data-model="iPhone 15" data-color="Bleu Titane" data-storage="128 Go" data-condition="Neuf" data-price="585000" data-name="iPhone 15 Pro 128 Go">
+  <div class="card-img">
+    <span class="badge-sale">-10%</span>
+    <img src="assets/uploads/dfe6a871_iphone15pro_blue.jpeg" alt="iPhone 15 Pro 128 Go" loading="lazy">
+    <span class="badge-stock">En stock</span>
+  </div>
+  <div class="card-body">
+    <div class="model">iPhone 15</div>
+    <h3>iPhone 15 Pro 128 Go</h3>
+    <div class="specs">128 Go · Bleu Titane · Neuf</div>
+    <div class="card-price"><span class="now">585 000 F</span><span class="old">650 000 F</span></div>
+  </div>
+</a><a href="produit-3.html" class="card reveal" style="display:block;"
+   data-model="iPhone 15" data-color="Vert" data-storage="128 Go" data-condition="Neuf" data-price="450000" data-name="iPhone 15 128 Go">
+  <div class="card-img">
+    <span class="badge-sale">-10%</span>
+    <img src="assets/uploads/96a3547c_iphone15_green..jpeg" alt="iPhone 15 128 Go" loading="lazy">
+    <span class="badge-stock">En stock</span>
+  </div>
+  <div class="card-body">
+    <div class="model">iPhone 15</div>
+    <h3>iPhone 15 128 Go</h3>
+    <div class="specs">128 Go · Vert · Neuf</div>
+    <div class="card-price"><span class="now">450 000 F</span><span class="old">500 000 F</span></div>
+  </div>
+</a><a href="produit-4.html" class="card reveal" style="display:block;"
+   data-model="iPhone 14" data-color="Minuit" data-storage="128 Go" data-condition="Neuf" data-price="380000" data-name="iPhone 14 128 Go">
+  <div class="card-img">
+    
+    <img src="assets/uploads/15adfd3e_iphone14_black.jpeg" alt="iPhone 14 128 Go" loading="lazy">
+    <span class="badge-stock">En stock</span>
+  </div>
+  <div class="card-body">
+    <div class="model">iPhone 14</div>
+    <h3>iPhone 14 128 Go</h3>
+    <div class="specs">128 Go · Minuit · Neuf</div>
+    <div class="card-price"><span class="now">380 000 F</span></div>
+  </div>
+</a><a href="produit-5.html" class="card reveal" style="display:block;"
+   data-model="iPhone 13" data-color="Rouge (PRODUCT)" data-storage="128 Go" data-condition="Reconditionné A+" data-price="300000" data-name="iPhone 13 128 Go">
+  <div class="card-img">
+    <span class="badge-sale">-14%</span>
+    <img src="assets/uploads/096da1e4_iphone13_red.jpg.jpeg" alt="iPhone 13 128 Go" loading="lazy">
+    <span class="badge-stock">En stock</span>
+  </div>
+  <div class="card-body">
+    <div class="model">iPhone 13</div>
+    <h3>iPhone 13 128 Go</h3>
+    <div class="specs">128 Go · Rouge (PRODUCT) · Reconditionné A+</div>
+    <div class="card-price"><span class="now">300 000 F</span><span class="old">350 000 F</span></div>
+  </div>
+</a><a href="produit-6.html" class="card reveal" style="display:block;"
+   data-model="iPhone 12" data-color="Bleu Pacifique" data-storage="64 Go" data-condition="Reconditionné A" data-price="220000" data-name="iPhone 12 64 Go">
+  <div class="card-img">
+    
+    <img src="assets/uploads/d2d56a3e_iphone12_blue..jpeg" alt="iPhone 12 64 Go" loading="lazy">
+    <span class="badge-stock">En stock</span>
+  </div>
+  <div class="card-body">
+    <div class="model">iPhone 12</div>
+    <h3>iPhone 12 64 Go</h3>
+    <div class="specs">64 Go · Bleu Pacifique · Reconditionné A</div>
+    <div class="card-price"><span class="now">220 000 F</span></div>
+  </div>
+</a></div>
+      <div class="empty" id="catalog-empty" style="display:none; border:1px dashed rgba(255,255,255,0.15); border-radius:16px;">
+        <div class="ico">🔍</div><h3>Aucun produit trouvé</h3><p>Essayez d'autres filtres ou revenez plus tard.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>
+  <footer>
+  <div class="footer-grid">
+    <div>
+      <h4>Bûcheur Études & Business</h4>
+      <p>Votre boutique en ligne de confiance pour les iPhones. Produits authentiques, prix justes et livraison rapide partout au Sénégal.</p>
+    </div>
+    <div>
+      <h4>Liens rapides</h4>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="panier.html">Panier</a>
+      <a href="compte.html">Mon compte</a>
+      <a href="admin.html">Aperçu admin</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>Paiement : Wave · Orange Money · À la livraison</p>
+      <p style="margin-top:8px;">📞 <a href="https://wa.me/221777572776" target="_blank" rel="noopener">+221 77 757 27 76</a></p>
+      <p>📍 Rufisque & Nord-Foire</p>
+      <p>🇸🇳 Sénégal</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Bûcheur Études & Business — Tous droits réservés · Vitrine statique</div>
+</footer>
+<a href="https://wa.me/221777572776?text=Bonjour%20B%C3%BBcheur%20%C3%89tudes%20%26%20Business%2C%20je%20souhaite%20des%20informations" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Discuter sur WhatsApp">💬</a>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/demo.js"></script>
+</body>
+</html>

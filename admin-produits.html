@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vitrine de présentation du site e-commerce Bûcheur Études & Business — iPhone au Sénégal.">
+  <title>Espace Admin · Bûcheur Études &amp; Business</title>
+  <link rel="icon" href="assets/uploads/logo.jpg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/vitrine.css">
+  <link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body>
+  <div class="demo-bar">Vitrine de démonstration — design et parcours réels, achats simulés · <a href="https://github.com/K4izen404/bucheur-store" target="_blank" rel="noopener">Voir le projet complet</a></div>
+<header>
+  <nav class="navbar">
+    <a href="index.html" class="brand">
+      <img src="assets/uploads/logo.jpg" alt="Bûcheur Études & Business">
+      <span>BÛCHEUR <em>ÉTUDES &amp; BUSINESS</em></span>
+    </a>
+    <button class="menu-toggle" aria-label="Menu">☰</button>
+    <div class="nav-links">
+      <a href="index.html">Accueil</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="https://wa.me/221777572776?text=Bonjour%20B%C3%BBcheur%20%C3%89tudes%20%26%20Business%2C%20j%27ai%20une%20question" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="compte.html">Connexion</a>
+    </div>
+    <a href="panier.html" class="cart-btn">🛒 <span>Panier</span><span class="cart-badge">0</span></a>
+  </nav>
+</header>
+  <main>
+    <div class="toasts" id="toast-container" aria-live="polite"></div>
+    <div class="admin-layout">
+  <aside class="sidebar">
+    <div class="brand"><img src="assets/uploads/logo.jpg" alt=""><span>BÛCHEUR<em>ÉTUDES &amp; BUSINESS</em></span></div>
+    <a href="admin.html">📊 Tableau de bord</a>
+    <a href="admin-produits.html" class="active">📦 Produits</a>
+    <a href="admin-commandes.html">🧾 Commandes</a>
+    <a href="#" data-demo-action="Gestion des utilisateurs — écran non inclus dans la vitrine.">👥 Utilisateurs</a>
+    <a href="#" data-demo-action="Réglages — écran non inclus dans la vitrine.">⚙️ Réglages</a>
+    <div class="spacer"></div>
+    <a href="index.html">🌐 Voir le site</a>
+    <a href="#" data-demo-action="Déconnexion simulée.">🚪 Déconnexion</a>
+  </aside>
+  <div class="main">
+  <div class="page-title"><span>📦 Produits</span><button type="button" data-demo-action="Ajout de produit simulé." class="btn btn-gold">+ Ajouter un produit</button></div>
+  <div class="demo-note reveal">👀 Table des produits avec actions simulées.</div>
+  <div class="panel">
+    <table>
+      <tr><th></th><th>Nom</th><th>Modèle</th><th>Prix</th><th>Stock</th><th>État</th><th>Vedette</th><th>Actions</th></tr>
+      <tr>
+      <td><img class="thumb" src="assets/uploads/dd4dcbff_iphone15promax_titanium..jpg" alt=""></td>
+      <td><b>iPhone 15 Pro Max 256 Go</b></td>
+      <td>iPhone 15</td>
+      <td style="color:var(--gold); font-weight:700;">675 000 F</td>
+      <td style="color:var(--green); font-weight:700;">10</td>
+      <td><span class="badge-pill badge-order">Neuf</span></td>
+      <td>⭐</td>
+      <td style="white-space:nowrap;">
+        <a href="#" data-demo-action="Modification simulée." class="btn btn-outline btn-sm">Modifier</a>
+        <button type="button" data-demo-action="Suppression simulée." class="btn btn-red btn-sm">Suppr.</button>
+      </td>
+    </tr><tr>
+      <td><img class="thumb" src="assets/uploads/dfe6a871_iphone15pro_blue.jpeg" alt=""></td>
+      <td><b>iPhone 15 Pro 128 Go</b></td>
+      <td>iPhone 15</td>
+      <td style="color:var(--gold); font-weight:700;">585 000 F</td>
+      <td style="color:var(--green); font-weight:700;">4</td>
+      <td><span class="badge-pill badge-order">Neuf</span></td>
+      <td>⭐</td>
+      <td style="white-space:nowrap;">
+        <a href="#" data-demo-action="Modification simulée." class="btn btn-outline btn-sm">Modifier</a>
+        <button type="button" data-demo-action="Suppression simulée." class="btn btn-red btn-sm">Suppr.</button>
+      </td>
+    </tr><tr>
+      <td><img class="thumb" src="assets/uploads/96a3547c_iphone15_green..jpeg" alt=""></td>
+      <td><b>iPhone 15 128 Go</b></td>
+      <td>iPhone 15</td>
+      <td style="color:var(--gold); font-weight:700;">450 000 F</td>
+      <td style="color:var(--green); font-weight:700;">10</td>
+      <td><span class="badge-pill badge-order">Neuf</span></td>
+      <td>—</td>
+      <td style="white-space:nowrap;">
+        <a href="#" data-demo-action="Modification simulée." class="btn btn-outline btn-sm">Modifier</a>
+        <button type="button" data-demo-action="Suppression simulée." class="btn btn-red btn-sm">Suppr.</button>
+      </td>
+    </tr><tr>
+      <td><img class="thumb" src="assets/uploads/15adfd3e_iphone14_black.jpeg" alt=""></td>
+      <td><b>iPhone 14 128 Go</b></td>
+      <td>iPhone 14</td>
+      <td style="color:var(--gold); font-weight:700;">380 000 F</td>
+      <td style="color:var(--green); font-weight:700;">10</td>
+      <td><span class="badge-pill badge-order">Neuf</span></td>
+      <td>—</td>
+      <td style="white-space:nowrap;">
+        <a href="#" data-demo-action="Modification simulée." class="btn btn-outline btn-sm">Modifier</a>
+        <button type="button" data-demo-action="Suppression simulée." class="btn btn-red btn-sm">Suppr.</button>
+      </td>
+    </tr><tr>
+      <td><img class="thumb" src="assets/uploads/096da1e4_iphone13_red.jpg.jpeg" alt=""></td>
+      <td><b>iPhone 13 128 Go</b></td>
+      <td>iPhone 13</td>
+      <td style="color:var(--gold); font-weight:700;">300 000 F</td>
+      <td style="color:var(--green); font-weight:700;">4</td>
+      <td><span class="badge-pill badge-order">Reconditionné A+</span></td>
+      <td>—</td>
+      <td style="white-space:nowrap;">
+        <a href="#" data-demo-action="Modification simulée." class="btn btn-outline btn-sm">Modifier</a>
+        <button type="button" data-demo-action="Suppression simulée." class="btn btn-red btn-sm">Suppr.</button>
+      </td>
+    </tr><tr>
+      <td><img class="thumb" src="assets/uploads/d2d56a3e_iphone12_blue..jpeg" alt=""></td>
+      <td><b>iPhone 12 64 Go</b></td>
+      <td>iPhone 12</td>
+      <td style="color:var(--gold); font-weight:700;">220 000 F</td>
+      <td style="color:var(--green); font-weight:700;">11</td>
+      <td><span class="badge-pill badge-order">Reconditionné A</span></td>
+      <td>—</td>
+      <td style="white-space:nowrap;">
+        <a href="#" data-demo-action="Modification simulée." class="btn btn-outline btn-sm">Modifier</a>
+        <button type="button" data-demo-action="Suppression simulée." class="btn btn-red btn-sm">Suppr.</button>
+      </td>
+    </tr>
+    </table>
+  </div>
+</div>
+  </main>
+  <footer>
+  <div class="footer-grid">
+    <div>
+      <h4>Bûcheur Études & Business</h4>
+      <p>Votre boutique en ligne de confiance pour les iPhones. Produits authentiques, prix justes et livraison rapide partout au Sénégal.</p>
+    </div>
+    <div>
+      <h4>Liens rapides</h4>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="panier.html">Panier</a>
+      <a href="compte.html">Mon compte</a>
+      <a href="admin.html">Aperçu admin</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>Paiement : Wave · Orange Money · À la livraison</p>
+      <p style="margin-top:8px;">📞 <a href="https://wa.me/221777572776" target="_blank" rel="noopener">+221 77 757 27 76</a></p>
+      <p>📍 Rufisque & Nord-Foire</p>
+      <p>🇸🇳 Sénégal</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Bûcheur Études & Business — Tous droits réservés · Vitrine statique</div>
+</footer>
+<a href="https://wa.me/221777572776?text=Bonjour%20B%C3%BBcheur%20%C3%89tudes%20%26%20Business%2C%20je%20souhaite%20des%20informations" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Discuter sur WhatsApp">💬</a>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/demo.js"></script>
+</body>
+</html>

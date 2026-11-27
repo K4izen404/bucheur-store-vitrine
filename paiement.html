@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vitrine de présentation du site e-commerce Bûcheur Études & Business — iPhone au Sénégal.">
+  <title>Paiement · Bûcheur Études &amp; Business</title>
+  <link rel="icon" href="assets/uploads/logo.jpg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/vitrine.css">
+</head>
+<body>
+  <div class="demo-bar">Vitrine de démonstration — design et parcours réels, achats simulés · <a href="https://github.com/K4izen404/bucheur-store" target="_blank" rel="noopener">Voir le projet complet</a></div>
+<header>
+  <nav class="navbar">
+    <a href="index.html" class="brand">
+      <img src="assets/uploads/logo.jpg" alt="Bûcheur Études & Business">
+      <span>BÛCHEUR <em>ÉTUDES &amp; BUSINESS</em></span>
+    </a>
+    <button class="menu-toggle" aria-label="Menu">☰</button>
+    <div class="nav-links">
+      <a href="index.html">Accueil</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="https://wa.me/221777572776?text=Bonjour%20B%C3%BBcheur%20%C3%89tudes%20%26%20Business%2C%20j%27ai%20une%20question" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="compte.html">Connexion</a>
+    </div>
+    <a href="panier.html" class="cart-btn" class="active">🛒 <span>Panier</span><span class="cart-badge">0</span></a>
+  </nav>
+</header>
+  <main>
+    <div class="toasts" id="toast-container" aria-live="polite"></div>
+    
+<section class="section">
+  <div class="steps-bar" role="navigation" aria-label="Étapes de commande">
+  <div class="step done"><span class="step-num">✓</span><span class="step-label">Infos</span></div>
+  <div class="step-line done"></div>
+  <div class="step done"><span class="step-num">2</span><span class="step-label">Paiement</span></div>
+  <div class="step-line"></div>
+  <div class="step"><span class="step-num">3</span><span class="step-label">Confirmation</span></div>
+</div>
+  <div class="payment-card panel reveal">
+    <div class="demo-note reveal">👀 Écran de paiement Wave reproduit à titre de démonstration.</div>
+    <div class="pm-ico-big pm-wave" style="background:linear-gradient(120deg,#38bdf8,#0ea5e9); color:#06222e;">W</div>
+    <h2>Paiement Wave</h2>
+    <p style="color:var(--gray);">Commande n°1042 · <b style="color:var(--gold);" data-cart-total>0 F</b></p>
+    <ol class="steps">
+      <li><b>1.</b> Ouvrez votre application Wave et payez le montant exact indiqué au numéro Bûcheur.</li>
+      <li><b>2.</b> Copiez la <b>référence de la transaction</b> (ex : TCN4Y4ZC3FM) affichée après le paiement.</li>
+      <li><b>3.</b> Collez-la ci-dessous et validez. Nous confirmons votre paiement sur notre compte.</li>
+    </ol>
+    <a href="#" data-demo-action="Paiement Wave simulé — aucune transaction réelle." class="btn btn-wave btn-block" style="font-size:16px; padding:15px;">🌊 Payer avec Wave</a>
+    <p style="color:var(--gray); margin:10px 0 16px;">Dans le vrai site, ce bouton ouvre le lien Wave sécurisé dans un nouvel onglet.</p>
+    <form class="demo-form" style="margin-top:6px;">
+      <label for="ref" style="display:block; margin-bottom:8px;">Référence de votre paiement Wave</label>
+      <input id="ref" type="text" required minlength="12" maxlength="15" placeholder="Ex : TCN4Y4ZC3FM" style="width:100%; padding:13px; font-size:15px; border-radius:12px; border:1px solid rgba(255,255,255,0.12); background:var(--dark-3); color:var(--white); margin-bottom:14px;">
+      <button class="btn btn-gold btn-block" style="padding:14px;">J'ai payé — Valider ma référence</button>
+    </form>
+    <a href="succes.html" class="btn btn-outline btn-block mt">Voir la confirmation →</a>
+  </div>
+</section>
+
+  </main>
+  <footer>
+  <div class="footer-grid">
+    <div>
+      <h4>Bûcheur Études & Business</h4>
+      <p>Votre boutique en ligne de confiance pour les iPhones. Produits authentiques, prix justes et livraison rapide partout au Sénégal.</p>
+    </div>
+    <div>
+      <h4>Liens rapides</h4>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="panier.html">Panier</a>
+      <a href="compte.html">Mon compte</a>
+      <a href="admin.html">Aperçu admin</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>Paiement : Wave · Orange Money · À la livraison</p>
+      <p style="margin-top:8px;">📞 <a href="https://wa.me/221777572776" target="_blank" rel="noopener">+221 77 757 27 76</a></p>
+      <p>📍 Rufisque & Nord-Foire</p>
+      <p>🇸🇳 Sénégal</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Bûcheur Études & Business — Tous droits réservés · Vitrine statique</div>
+</footer>
+<a href="https://wa.me/221777572776?text=Bonjour%20B%C3%BBcheur%20%C3%89tudes%20%26%20Business%2C%20je%20souhaite%20des%20informations" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Discuter sur WhatsApp">💬</a>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/demo.js"></script>
+</body>
+</html>

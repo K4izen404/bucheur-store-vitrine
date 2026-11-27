@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vitrine de présentation du site e-commerce Bûcheur Études & Business — iPhone au Sénégal.">
+  <title>Espace Admin · Bûcheur Études &amp; Business</title>
+  <link rel="icon" href="assets/uploads/logo.jpg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/vitrine.css">
+  <link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body>
+  <div class="demo-bar">Vitrine de démonstration — design et parcours réels, achats simulés · <a href="https://github.com/K4izen404/bucheur-store" target="_blank" rel="noopener">Voir le projet complet</a></div>
+<header>
+  <nav class="navbar">
+    <a href="index.html" class="brand">
+      <img src="assets/uploads/logo.jpg" alt="Bûcheur Études & Business">
+      <span>BÛCHEUR <em>ÉTUDES &amp; BUSINESS</em></span>
+    </a>
+    <button class="menu-toggle" aria-label="Menu">☰</button>
+    <div class="nav-links">
+      <a href="index.html">Accueil</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="https://wa.me/221777572776?text=Bonjour%20B%C3%BBcheur%20%C3%89tudes%20%26%20Business%2C%20j%27ai%20une%20question" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="compte.html">Connexion</a>
+    </div>
+    <a href="panier.html" class="cart-btn">🛒 <span>Panier</span><span class="cart-badge">0</span></a>
+  </nav>
+</header>
+  <main>
+    <div class="toasts" id="toast-container" aria-live="polite"></div>
+    <div class="admin-layout">
+  <aside class="sidebar">
+    <div class="brand"><img src="assets/uploads/logo.jpg" alt=""><span>BÛCHEUR<em>ÉTUDES &amp; BUSINESS</em></span></div>
+    <a href="admin.html" class="active">📊 Tableau de bord</a>
+    <a href="admin-produits.html">📦 Produits</a>
+    <a href="admin-commandes.html">🧾 Commandes</a>
+    <a href="#" data-demo-action="Gestion des utilisateurs — écran non inclus dans la vitrine.">👥 Utilisateurs</a>
+    <a href="#" data-demo-action="Réglages — écran non inclus dans la vitrine.">⚙️ Réglages</a>
+    <div class="spacer"></div>
+    <a href="index.html">🌐 Voir le site</a>
+    <a href="#" data-demo-action="Déconnexion simulée.">🚪 Déconnexion</a>
+  </aside>
+  <div class="main">
+  <div class="page-title">📊 Tableau de bord <span class="demo-pill">Données d'exemple</span></div>
+  <div class="demo-note reveal">👀 Aperçu de l'interface admin : les chiffres sont fictifs.</div>
+  <div class="cards-row">
+    <div class="stat-card"><div class="label">Chiffre d'affaires total</div><div class="value gold">1 875 000 F</div></div>
+    <div class="stat-card"><div class="label">CA aujourd'hui</div><div class="value green">450 000 F</div></div>
+    <div class="stat-card"><div class="label">CA 7 derniers jours</div><div class="value blue">1 125 000 F</div></div>
+    <div class="stat-card"><div class="label">Commandes</div><div class="value">12</div></div>
+    <div class="stat-card"><div class="label">Paiements en attente</div><div class="value orange">2</div></div>
+    <div class="stat-card"><div class="label">Stock faible (≤ 3)</div><div class="value red">2</div></div>
+  </div>
+  <div class="cards-row">
+    <div class="stat-card"><div class="label">Revenus Wave</div><div class="value blue">1 425 000 F</div></div>
+    <div class="stat-card"><div class="label">Revenus Orange Money</div><div class="value orange">0 F</div></div>
+  </div>
+  <div class="panel">
+    <h3>📈 Chiffre d'affaires — 7 derniers jours</h3>
+    <div class="bars"><div class="bar-col"><div class="val">180k</div><div class="bar" style="height:43%;" title="180 000 F"></div><div class="day">Lun</div></div><div class="bar-col"><div class="val">260k</div><div class="bar" style="height:63%;" title="260 000 F"></div><div class="day">Mar</div></div><div class="bar-col"><div class="val">120k</div><div class="bar" style="height:29%;" title="120 000 F"></div><div class="day">Mer</div></div><div class="bar-col"><div class="val">320k</div><div class="bar" style="height:78%;" title="320 000 F"></div><div class="day">Jeu</div></div><div class="bar-col"><div class="val">210k</div><div class="bar" style="height:51%;" title="210 000 F"></div><div class="day">Ven</div></div><div class="bar-col"><div class="val">410k</div><div class="bar" style="height:100%;" title="410 000 F"></div><div class="day">Sam</div></div><div class="bar-col"><div class="val">375k</div><div class="bar" style="height:91%;" title="375 000 F"></div><div class="day">Dim</div></div></div>
+  </div>
+  <div class="split" style="display:grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+    <div class="panel">
+      <h3>🏆 Produits les plus vendus</h3>
+      <table><tr><th>Produit</th><th>Qté</th><th>CA</th></tr>
+        <tr><td>iPhone 15 Pro Max 256 Go</td><td>4</td><td style="color:var(--gold); font-weight:700;">2 700 000 F</td></tr>
+        <tr><td>iPhone 15 Pro 128 Go</td><td>3</td><td style="color:var(--gold); font-weight:700;">1 755 000 F</td></tr>
+        <tr><td>iPhone 13 128 Go</td><td>2</td><td style="color:var(--gold); font-weight:700;">600 000 F</td></tr>
+      </table>
+    </div>
+    <div class="panel">
+      <h3>🕐 Dernières commandes</h3>
+      <table><tr><th>#</th><th>Client</th><th>Total</th><th>Statut</th></tr>
+        <tr><td><a href="admin-commandes.html">#1042</a></td><td>Amina Diallo</td><td style="font-weight:700;">675 000 F</td><td><span class="badge-pill badge-pending">En attente</span></td></tr>
+        <tr><td><a href="admin-commandes.html">#1041</a></td><td>Moussa Fall</td><td style="font-weight:700;">585 000 F</td><td><span class="badge-pill badge-paid">Payé</span></td></tr>
+        <tr><td><a href="admin-commandes.html">#1040</a></td><td>Fatou Ndiaye</td><td style="font-weight:700;">450 000 F</td><td><span class="badge-pill badge-paid">Payé</span></td></tr>
+        <tr><td><a href="admin-commandes.html">#1039</a></td><td>Ibrahima Sy</td><td style="font-weight:700;">380 000 F</td><td><span class="badge-pill badge-paid">Payé</span></td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+  </main>
+  <footer>
+  <div class="footer-grid">
+    <div>
+      <h4>Bûcheur Études & Business</h4>
+      <p>Votre boutique en ligne de confiance pour les iPhones. Produits authentiques, prix justes et livraison rapide partout au Sénégal.</p>
+    </div>
+    <div>
+      <h4>Liens rapides</h4>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="panier.html">Panier</a>
+      <a href="compte.html">Mon compte</a>
+      <a href="admin.html">Aperçu admin</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>Paiement : Wave · Orange Money · À la livraison</p>
+      <p style="margin-top:8px;">📞 <a href="https://wa.me/221777572776" target="_blank" rel="noopener">+221 77 757 27 76</a></p>
+      <p>📍 Rufisque & Nord-Foire</p>
+      <p>🇸🇳 Sénégal</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Bûcheur Études & Business — Tous droits réservés · Vitrine statique</div>
+</footer>
+<a href="https://wa.me/221777572776?text=Bonjour%20B%C3%BBcheur%20%C3%89tudes%20%26%20Business%2C%20je%20souhaite%20des%20informations" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Discuter sur WhatsApp">💬</a>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/demo.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vitrine de présentation du site e-commerce Bûcheur Études & Business — iPhone au Sénégal.">
+  <title>Commande · Bûcheur Études &amp; Business</title>
+  <link rel="icon" href="assets/uploads/logo.jpg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/vitrine.css">
+</head>
+<body>
+  <div class="demo-bar">Vitrine de démonstration — design et parcours réels, achats simulés · <a href="https://github.com/K4izen404/bucheur-store" target="_blank" rel="noopener">Voir le projet complet</a></div>
+<header>
+  <nav class="navbar">
+    <a href="index.html" class="brand">
+      <img src="assets/uploads/logo.jpg" alt="Bûcheur Études & Business">
+      <span>BÛCHEUR <em>ÉTUDES &amp; BUSINESS</em></span>
+    </a>
+    <button class="menu-toggle" aria-label="Menu">☰</button>
+    <div class="nav-links">
+      <a href="index.html">Accueil</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="https://wa.me/221777572776?text=Bonjour%20B%C3%BBcheur%20%C3%89tudes%20%26%20Business%2C%20j%27ai%20une%20question" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="compte.html">Connexion</a>
+    </div>
+    <a href="panier.html" class="cart-btn" class="active">🛒 <span>Panier</span><span class="cart-badge">0</span></a>
+  </nav>
+</header>
+  <main>
+    <div class="toasts" id="toast-container" aria-live="polite"></div>
+    
+<section class="section">
+  <div class="steps-bar" role="navigation" aria-label="Étapes de commande">
+  <div class="step done"><span class="step-num">1</span><span class="step-label">Infos</span></div>
+  <div class="step-line"></div>
+  <div class="step"><span class="step-num">2</span><span class="step-label">Paiement</span></div>
+  <div class="step-line"></div>
+  <div class="step"><span class="step-num">3</span><span class="step-label">Confirmation</span></div>
+</div>
+  <div class="section-head reveal"><h2>Finaliser ma commande</h2></div>
+  <div class="demo-note reveal">👀 Cette page est une démonstration statique : aucun formulaire n'envoie de donnée et aucun paiement n'est effectué.</div>
+  <div class="split">
+    <form class="panel reveal demo-form" style="grid-column:1;">
+      <h3>👤 Vos informations</h3>
+      <div class="field"><label for="co-name">Nom complet *</label><input type="text" id="co-name" name="name" required value="Amina Diallo"></div>
+      <div class="field"><label for="co-phone">Téléphone * <span class="tag-line">(ex : 77 123 45 67)</span></label><input type="tel" id="co-phone" name="phone" required placeholder="77 000 00 00" value="77 123 45 67"></div>
+      <div class="field"><label for="co-email">Email (optionnel)</label><input type="email" id="co-email" name="email" value="amina.diallo@example.com"></div>
+      <div class="field"><label for="co-address">Adresse de livraison</label><input type="text" id="co-address" name="address" required placeholder="Quartier, ville…" value="Rufisque, Dakar"></div>
+      <div class="field"><label for="co-note">Note (optionnel)</label><textarea id="co-note" name="note" placeholder="Précisions sur la livraison…"></textarea></div>
+      <h3 style="margin-top:20px;">💳 Moyen de paiement</h3>
+      <div class="pay-methods">
+        <label class="pay-method"><input type="radio" name="payment_method" value="wave" checked><span class="pm-ico pm-wave">W</span><span><span class="pm-name">Wave</span><br><span class="pm-desc">Paiement instantané via votre compte Wave</span></span></label>
+        <label class="pay-method" style="opacity:0.6;"><input type="radio" name="payment_method" value="om" disabled><span class="pm-ico pm-om">OM</span><span><span class="pm-name">Orange Money <span class="badge-pill" style="background:rgba(249,115,22,0.15); color:var(--orange);">Bientôt</span></span><br><span class="pm-desc">Disponible très prochainement</span></span></label>
+        <label class="pay-method"><input type="radio" name="payment_method" value="cod"><span class="pm-ico pm-cod">💵</span><span><span class="pm-name">À la livraison</span><br><span class="pm-desc">Payez en espèces à la réception</span></span></label>
+      </div>
+      <button type="submit" class="btn btn-gold btn-block mt" style="font-size:16px; padding:15px;">Confirmer la commande →</button>
+    </form>
+    <div class="panel reveal d1">
+      <h3>Récapitulatif</h3>
+      <div id="order-items"></div>
+      <div class="summary-line total"><span>Total</span><span data-cart-total>0 F</span></div>
+      <div style="margin-top:14px; padding:12px; background:var(--dark-3); border-radius:10px; font-size:12.5px; color:var(--gray);">🔒 Paiement sécurisé — vos données sont protégées.</div>
+      <a href="paiement.html" class="btn btn-outline btn-block mt">Voir l'étape suivante →</a>
+    </div>
+  </div>
+</section>
+
+  </main>
+  <footer>
+  <div class="footer-grid">
+    <div>
+      <h4>Bûcheur Études & Business</h4>
+      <p>Votre boutique en ligne de confiance pour les iPhones. Produits authentiques, prix justes et livraison rapide partout au Sénégal.</p>
+    </div>
+    <div>
+      <h4>Liens rapides</h4>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="panier.html">Panier</a>
+      <a href="compte.html">Mon compte</a>
+      <a href="admin.html">Aperçu admin</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>Paiement : Wave · Orange Money · À la livraison</p>
+      <p style="margin-top:8px;">📞 <a href="https://wa.me/221777572776" target="_blank" rel="noopener">+221 77 757 27 76</a></p>
+      <p>📍 Rufisque & Nord-Foire</p>
+      <p>🇸🇳 Sénégal</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Bûcheur Études & Business — Tous droits réservés · Vitrine statique</div>
+</footer>
+<a href="https://wa.me/221777572776?text=Bonjour%20B%C3%BBcheur%20%C3%89tudes%20%26%20Business%2C%20je%20souhaite%20des%20informations" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Discuter sur WhatsApp">💬</a>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/demo.js"></script>
+</body>
+</html>
